@@ -1,0 +1,201 @@
+{
+  "objectClassName": "domain",
+  "handle": "DO18096127-GMO",
+  "ldhName": "nshvylirk.shop",
+  "links": [
+    {
+      "value": "https://rdap.dynadot.com/",
+      "rel": "about",
+      "href": "https://rdap.dynadot.com/",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.dynadot.com/domain/nshvylirk.shop",
+      "rel": "related",
+      "href": "https://rdap.dynadot.com/domain/nshvylirk.shop",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.gmoregistry.net/rdap/domain/nshvylirk.shop",
+      "rel": "self",
+      "href": "https://rdap.gmoregistry.net/rdap/domain/nshvylirk.shop",
+      "type": "application/rdap+json"
+    }
+  ],
+  "status": [
+    "server hold",
+    "client hold",
+    "client transfer prohibited",
+    "inactive"
+  ],
+  "entities": [
+    {
+      "objectClassName": "entity",
+      "handle": "472",
+      "roles": [
+        "registrar"
+      ],
+      "publicIds": [
+        {
+          "type": "IANA Registrar ID",
+          "identifier": "472"
+        }
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Dynadot Inc."
+          ]
+        ]
+      ],
+      "entities": [
+        {
+          "objectClassName": "entity",
+          "roles": [
+            "abuse"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@dynadot.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": "voice"
+                },
+                "uri",
+                "tel:+1.6502620100"
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Dynadot Inc."
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2026-07-06T03:08:48.0Z"
+    },
+    {
+      "eventAction": "expiration",
+      "eventDate": "2027-07-06T23:59:59.0Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2026-07-10T11:54:55.0Z"
+    },
+    {
+      "eventAction": "last update of RDAP database",
+      "eventDate": "2026-12-06T06:04:14.0Z"
+    }
+  ],
+  "secureDNS": {
+    "delegationSigned": false
+  },
+  "rdapConformance": [
+    "rdap_level_0",
+    "icann_rdap_response_profile_1",
+    "icann_rdap_technical_implementation_guide_1"
+  ],
+  "notices": [
+    {
+      "title": "Status Codes",
+      "description": [
+        "For more information on domain status codes, please visit https://icann.org/epp"
+      ],
+      "links": [
+        {
+          "value": "https://icann.org/epp",
+          "rel": "alternate",
+          "href": "https://icann.org/epp",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "RDDS Inaccuracy Complaint Form",
+      "description": [
+        "URL of the ICANN RDDS Inaccuracy Complaint Form: https://www.icann.org/wicf"
+      ],
+      "links": [
+        {
+          "value": "https://www.icann.org/wicf/",
+          "rel": "alternate",
+          "href": "https://www.icann.org/wicf/",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Privacy Policy",
+      "description": [
+        "GMO Registry prioritizes data privacy, adhering to strict policies and collaborating with partners to protect customer information."
+      ],
+      "links": [
+        {
+          "value": "https://www.gmoregistry.com/en/privacy/",
+          "rel": "alternate",
+          "href": "https://www.gmoregistry.com/en/privacy/",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "description": [
+        "This response conforms to the RDAP Operational Profile for gTLD Registries and Registrars version 1.0"
+      ]
+    },
+    {
+      "title": "Terms of Service",
+      "description": [
+        "Please query the RDAP service of the Registrar of Record identified in this output for information on how to contact the Registrar, Registrant, Admin, or Tech contact of the queried domain name.",
+        "",
+        "This RDAP service is provided by GMO Registry and only contains information pertaining to Internet domain names we have registered for our customers.",
+        "GMO Registry does not guarantee the accuracy of this data.",
+        "",
+        "By using this service you are agreeing;",
+        "",
+        "(1) only to use the data for lawful purposes.",
+        "(2) not to use any information presented here for any purpose other than determining ownership of domain names.",
+        "..."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.gmoregistry.net/rdap/domain/nshvylirk.shop",
+          "rel": "terms-of-service",
+          "href": "https://rdap.gmoregistry.net/tos",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "queried_url": "https://rdap.gmoregistry.net/rdap/domain/nshvylirk.shop"
+}
