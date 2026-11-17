@@ -106,7 +106,7 @@ flowchart LR
 |---|---|---|---|
 | 1 | Router admin page open on **http (port 80)** | The admin password crosses Wi-Fi in plain text | Always log in at `https://` and change the default admin password |
 | 2 | **11 of 14 devices are IoT** | Cheap devices get few security updates; one weak device sits on the same network as my laptop | Put IoT on a separate guest network, keep firmware updated |
-| 3 | **Cameras have no open ports**, but stream to the cloud | The real risk moves to the **camera account**: anyone who logs in sees inside the house and learns our routine | Strong unique password + two-factor authentication on the camera account |
+| 3 | **Cameras have no open ports**, but stream to the cloud | The real risk moves to the **camera account**: anyone who logs in sees inside the house and learns our routine | Randomly generated password stored only in my password manager, two-factor authentication, and cutting the camera's traffic "signal" by recording to local storage and keeping cameras on a separate IoT network |
 | 4 | Laptop **broadcasts its name** (mDNS) | Anyone on the same Wi-Fi (coffee shop, hotel) sees my first name and what sharing services my laptop offers | Rename the computer to something generic, turn off unused sharing services |
 | 5 | **DNS is unencrypted** | Anyone on the Wi-Fi sees every site I visit, even though the pages are encrypted. That's enough to build a targeted (spear) phishing message | Turn on encrypted DNS (Chrome: Secure DNS → Cloudflare) |
 | 6 | **4 apps send background telemetry** | Usage data leaves my laptop without me doing anything | Remove unused apps, turn off "send usage data" |
@@ -120,6 +120,7 @@ flowchart LR
 - **Why my own laptop shows no MAC:** Nmap learns MACs from other devices' replies, and a device doesn't reply to itself.
 - **DNS is the internet's phone book:** names go in, IP addresses come out. Whoever sees your DNS sees where you go.
 - **Who calls whom:** the cameras call out to the cloud instead of waiting for connections, so they don't need open ports.
+- **Traffic patterns leak too:** even encrypted, a camera uploads more when it sees motion. Someone watching the traffic volume could guess when people are home without seeing any video.
 - **Pick the right interface:** capturing on the wrong one gives you the wrong picture.
 - **Rate confidence:** "likely" and "not confirmed" are honest answers. Unknown devices get logged, not guessed.
 
