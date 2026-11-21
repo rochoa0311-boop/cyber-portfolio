@@ -113,6 +113,48 @@ Interface: lo0   Authorized writers: {'192.168.1.10'}
 ============================================================
 ```
 
+## Live Run
+
+The lab in action across three terminals. Prompts and paths are sanitized.
+
+**Terminal 1 — the PLC (the pump):**
+
+```
+$ sudo python3 plc_pump.py
+[22:57:20] Water-plant PLC online. Modbus listening on 127.0.0.1:502
+[22:57:20] Pump starts OFF. Waiting for commands...
+[22:58:06]   >>> PUMP TURNED ON
+```
+
+**Terminal 2 — the attacker (red team):**
+
+```
+$ python3 attacker.py
+[attacker] connecting to PLC at 127.0.0.1:502 (no password needed)...
+[attacker] pump is currently: OFF
+[attacker] sending command: WRITE SINGLE COIL 0 = ON
+[attacker] pump is now: ON
+[attacker] done. I never logged in. Nothing stopped me.
+```
+
+**Terminal 3 — the detector (blue team):**
+
+```
+$ sudo python3 detector.py
+Defender online. Watching Modbus traffic for unauthorized writes...
+Interface: lo0   Authorized writers: {'192.168.1.10'}
+
+============================================================
+[23:02:23] ALERT: UNAUTHORIZED WRITE TO PLC
+          from 127.0.0.1  ->  Write Single Coil (fc 5)
+          target coil/register: 0
+          (source is NOT on the authorized control-room list)
+============================================================
+```
+
+The pump flipped ON with no login (Terminal 1), and the detector caught the
+unauthorized write the instant it happened (Terminal 3).
+
 ## Findings and Fixes
 
 | # | Finding | Why it matters | Fix |
