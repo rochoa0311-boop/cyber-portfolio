@@ -17,7 +17,7 @@ Career changer building toward a **purple team** role (offense + defense). This 
 |---|---------|-----------|-------|--------|
 | 1 | [Delivery Scam Hunter](./01-delivery-scam-hunter) | Investigated 7 real SMS messages across 3 scam campaigns and mapped the attacker infrastructure behind them | WHOIS/RDAP, dig, urlscan.io, VirusTotal, ipinfo.io, crt.sh | ✅ Complete |
 | 2 | [Home Network Audit](./02-home-network-audit) | Audited a 14-device home network, enumerated router services, analyzed DNS/HTTP traffic, and documented 6 findings with fixes | Nmap, Wireshark, Python | ✅ Complete |
-| 3 | [Hack the Water Plant](./03-ics-water-plant-lab) | Build an ICS lab, demonstrate an unauthenticated Modbus attack, and document detection | OpenPLC, Python, Wireshark | ⏳ Planned |
+| 3 | [Hack the Water Plant](./03-ics-water-plant-lab) | Built an ICS lab, demonstrated an unauthenticated Modbus attack, and wrote a Python detector that catches it (purple team) | Python, Modbus, Wireshark, Scapy | ✅ Complete |
 
 ## Skills I'm Building
 
@@ -26,6 +26,7 @@ Career changer building toward a **purple team** role (offense + defense). This 
 - **Network recon:** Nmap device discovery and service scanning
 - **Traffic analysis:** Wireshark, DNS and HTTP filtering
 - **Scripting:** Python, Bash
+- **ICS/OT:** Modbus, PLC attack and detection
 - **Platforms:** Kali Linux, macOS, Docker
 
 ## Certifications
